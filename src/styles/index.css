@@ -468,3 +468,7 @@ input, select, textarea {
     display: flex;
   }
 }
+
+/* Digital Works / Aurora */
+:root{--bg-primary:#09090d;--bg-secondary:#111117;--bg-surface:#15151d;--bg-surface-hover:#202029;--bg-elevated:#1b1b24;--bg-glass:#15151d;--bg-glass-hover:#202029;--text-secondary:#b0b2bf;--text-tertiary:#989ba9;--text-accent:#b9a2e8;--gradient-primary:linear-gradient(90deg,#b14ccb,#7838bd 20%,#263ead 40%,#078fc9 62%,#13a78d 82%,#159b5e);--gradient-primary-hover:linear-gradient(90deg,#9948ba,#485bb6,#148c9e,#21896e);--gradient-bg:none;--gradient-accent:linear-gradient(90deg,#d28ce5,#a98bea 24%,#819cf0 46%,#56bfe1 65%,#5acbb2 84%,#56c78d);--shadow-glow-purple:0 6px 20px #0006;--shadow-glow-cyan:0 6px 20px #0006;--shadow-glow-pink:0 6px 20px #0006}.text-gradient{background:linear-gradient(90deg,#d28ce5,#a98bea 24%,#819cf0 46%,#56bfe1 65%,#5acbb2 84%,#56c78d);background-clip:text;-webkit-background-clip:text;-webkit-text-fill-color:transparent}.glass{backdrop-filter:none;-webkit-backdrop-filter:none}button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid #a8b8f1;outline-offset:3px}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
